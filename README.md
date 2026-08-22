@@ -17,7 +17,7 @@ A free Windows application that monitors Internet usage per application and Wind
 
 1. Download the latest installer:
 
-   **[Download TechyMads Network Monitor](https://www.mediafire.com/file/eabe7oh0gw18bda/TechyMadsNetworkMonitorSetup.exe/file)**
+   **[Download TechyMads Network Monitor](https://www.mediafire.com/file/kdibdgiqz8u573m/TechyMadsNetworkMonitorSetup_new.exe/file)**
 
 2. Run `TechyMadsNetworkMonitorSetup.exe`.
 3. Follow the installation wizard.
@@ -71,7 +71,7 @@ The local database is stored at:
 
 ## Download
 
-**[Download the latest version](https://www.mediafire.com/file/eabe7oh0gw18bda/TechyMadsNetworkMonitorSetup.exe/file)**
+**[Download the latest version](https://www.mediafire.com/file/kdibdgiqz8u573m/TechyMadsNetworkMonitorSetup_new.exe/file)**
 
 ---
 
